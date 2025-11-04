@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"KI306.Stebivka.Lab5","l":"CalcWFio"},{"p":"KI306.Stebivka.Lab5","l":"FioApp"}];updateSearchResults();
